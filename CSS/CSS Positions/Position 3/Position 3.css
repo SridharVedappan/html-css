@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  position: sticky;
+  height: 40px;
+  background-color: #333;
+  color: white;
+  padding: 15px 50px;
+  z-index: 1000;
+}
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 4px;
+}
+.navbar nav {
+  position: absolute;
+  text-align: right;
+  right: 30px;
+  top: 35%;
+}
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 20px;
+}
+#scroll {
+  padding-top: 50px;
+  padding-left: 30px;
+  font-size: 25px;
+  font-weight: bold;
+}
+#scroll-1 {
+  padding-left: 30px;
+  font-size: 18px;
+}
+.card {
+  position: relative;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  padding-top: 20px;
+  border-radius: 10px;
+  height: 200px;
+  width: 300px;
+  margin: 100px;
+  margin-left: 42%;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.card img {
+  width: 100px;
+  height: 100px;
+  border-style: solid;
+  border-radius: 50%;
+  border-color: rgb(202, 201, 201);
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff0000;
+  color: white;
+  font-size: 13px;
+  padding: 10px 15px 10px;
+  border-radius: 20px;
+  text-align: center;
+}
+#name {
+  font-weight: bold;
+  font-size: 25px;
+}
+#new {
+  text-align: right;
+  color: white;
+  background-color: red;
+}
+#role {
+  font-weight: 200;
+  font-size: 22px;
+  color: rgb(0, 0, 0);
+}
+.new {
+  position: absolute;
+}
+.scroll-content {
+  padding-left: 30px;
+  font-size: 20px;
+  margin-bottom: 100%;
+}
+
+#help {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}

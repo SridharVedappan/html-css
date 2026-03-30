@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: rgb(235, 235, 235);
+  box-sizing: border-box;
+  font-family: arial;
+}
+#name {
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+#role {
+  font-weight: 200;
+  font-size: 23px;
+  color: grey;
+}
+.card {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  width: 375px;
+  margin: 200px;
+  margin-bottom: 200px;
+  margin-left: 550px;
+  box-shadow: 0px 11px 11px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.card img {
+  width: 100px;
+  height: 100px;
+  border-style: solid;
+  border-radius: 50%;
+  border-color: rgb(202, 201, 201);
+  margin-top: 35px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 20px;
+  margin-bottom: 54px;
+}
+
+.card button {
+  background-color: #027bff;
+  border-radius: 6px;
+  color: white;
+  border-style: none;
+  font-size: 20px;
+  width: 305px;
+  height: 48px;
+  margin-bottom: 38px;
+}

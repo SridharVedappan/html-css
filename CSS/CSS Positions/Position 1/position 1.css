@@ -1,0 +1,36 @@
+/* Reset default browser styles  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+/* Style for sidebar */
+#side-bars {
+  position: fixed;
+  width: 20%;
+  height: 100%;
+  color: white;
+  padding-top: 50px;
+  background-color: rgb(49, 49, 49);
+}
+/* Style for sidebar options */
+.options {
+  padding: 0 0 20px 20px;
+}
+/* Style for main text content */
+.texts {
+  padding-left: 20.5%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+/* Style for "main content"-->h1 */
+#m-content {
+  padding-bottom: 20px;
+}
+/* Style for images */
+.image-1 {
+  padding-left: 20%;
+  max-width: 100%;
+  height: auto;
+}

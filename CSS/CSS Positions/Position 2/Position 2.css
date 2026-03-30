@@ -1,0 +1,28 @@
+/* Reset default browser styles  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+/* Image Section */
+.imgs {
+  max-width: 100%;
+  height: auto;
+}
+/* Header Section */
+#header-1 {
+  position: sticky;
+  background-color: black;
+  color: aliceblue;
+  height: 55px;
+  text-align: center;
+  padding-top: 18px;
+}
+/* Content Section */
+#content {
+  padding-left: 20px;
+  padding-top: 40px;
+  font-weight: 515;
+  padding-bottom: 40px;
+}

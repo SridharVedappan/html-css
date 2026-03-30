@@ -1,0 +1,82 @@
+body{
+    background-color: #F0F0F0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+#college{
+    margin-top: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+.card{
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: white;
+    width: 385px;
+    border-width: 4px;
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+#zoro{
+    margin-top: 8px;
+    width: 120px;
+    height: 120px;
+    border-radius: 70px;
+    border-style: solid;
+    border-color: #3498DB;
+    border-width: 3.5px;
+
+}
+.details{
+    padding-top: 10px;
+}
+#sd{
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 16px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    border: 2px;
+    border-color: rgb(231, 230, 230);
+    border-style: solid;
+    border-style: dotted;
+}
+#id-title{
+    font-size: 17.5px;
+    margin-bottom: 17px;
+    
+}
+
+.line{
+
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;       
+    height: 2.5px;           
+    background-color: rgb(205, 205, 205);
+}
+#std-name{
+    font-weight: bold;
+    font-size: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#valid{
+    font-size: 15px;
+    margin-top: 24px;
+}
+
+#sign{
+    font-size: 15px;
+    margin-top: 15px;
+    margin-bottom: 35px;
+    font-weight: normal;
+}

@@ -1,0 +1,82 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: arial;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 15px;
+  background-color: rgb(7, 38, 69);
+  height: 70px;
+  color: white;
+}
+
+/* Nav menu */
+.nav-menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+/* Main layout container */
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #273d56;
+  color: white;
+  height: calc(100vh - 70px);
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Hero section */
+.hero {
+  flex: 1;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Cards */
+.card {
+  display: flex;
+  justify-content: center;
+  background: rgb(0, 102, 255);
+  padding-top: 50px;
+  height: 120px;
+  width: 200px;
+
+  border-radius: 8px;
+  color: white;
+}

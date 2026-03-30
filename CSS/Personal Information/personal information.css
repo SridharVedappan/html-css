@@ -1,0 +1,229 @@
+body {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: rgb(235, 235, 235);
+  box-sizing: border-box;
+  font-family: arial;
+}
+#personal-info {
+  color: white;
+  background-color: #34495e;
+  text-align: center;
+  font-weight: bold;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  font-size: 40px;
+  border-style: solid;
+  border-width: 6px;
+  border-color: black;
+}
+
+.about {
+  background-color: #ecf0f1;
+  border-style: solid;
+  border-width: 4px;
+  height: 80px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+#sub-1 {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+#name {
+  font-size: 17px;
+}
+
+.skills {
+  border-style: solid;
+  border-width: 4px;
+  height: 80px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+#sub-2 {
+  font-weight: bold;
+  font-size: 30px;
+  padding-bottom: 10px;
+}
+
+.sk {
+  font-size: 17px;
+  border-style: solid;
+  border-width: 3px;
+  margin-bottom: 10px;
+  padding-left: 15px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  background-color: rgb(255, 255, 255);
+}
+.skills {
+  height: 330px;
+  background-color: #ecf0f1;
+}
+
+.Educations {
+  background-color: #ecf0f1;
+  border-style: solid;
+  border-width: 4px;
+  height: 80px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+}
+
+#sub-3 {
+  font-weight: bold;
+  font-size: 30px;
+  padding-bottom: 10px;
+}
+.Educations {
+  height: 180px;
+}
+
+.q {
+  font-size: 17px;
+  border-style: solid;
+  border-width: 3px;
+  margin-bottom: 10px;
+  padding-left: 15px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  background-color: rgb(255, 255, 255);
+}
+
+#sub-4 {
+  font-weight: bold;
+  font-size: 30px;
+  padding-bottom: 10px;
+}
+.projects {
+  background-color: #ecf0f1;
+  border-style: solid;
+  border-width: 4px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  height: 560px;
+}
+
+.project-1 {
+  font-size: 17px;
+  border-style: solid;
+  border-width: 3px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  background-color: rgb(255, 255, 255);
+}
+
+.title-1 {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 20px;
+}
+
+.btn {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 16px;
+  border-style: solid;
+  border-color: black;
+  border-width: 3px;
+  background-color: #c0c3c6;
+}
+
+.form {
+  background-color: #ecf0f1;
+  border-style: solid;
+  border-width: 4px;
+  height: 410px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.Contacts {
+  margin-top: 15px;
+  font-size: 17px;
+  border-color: #000000;
+  border-style: solid;
+  border-width: 3px;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 1420px;
+  font-family: arial;
+  padding-left: 16px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  background-color: rgb(255, 255, 255);
+}
+
+#s-btn {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  font-size: 16px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  border-width: 3px;
+  background-color: #34495e;
+  color: white;
+}
+#contact1 {
+  margin-top: 15px;
+}
+
+#footer {
+  text-align: center;
+  color: white;
+  background-color: #34495e;
+  text-align: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  font-size: 20px;
+  border-style: solid;
+  border-width: 7px;
+  border-left: 0ch;
+  border-right: 0ch;
+  border-color: black;
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Universal Registration & Management Form</h1>
+    <hr>
+    <form >
+        <fieldset>
+            <legend>
+                <h2>Personal Details</h2>
+            </legend>
+            <label>Full Name: </label> 
+            <input type="text">
+            <br><br>
+
+            <label>Email: </label>
+            <input type="text">
+            <br><br>
+
+            <label>Phone Number: </label> 
+            <input type="text">
+            <br><br>
+
+            <label>Date of Birth: </label>
+            <input type="date"><br><br>
+
+            <label>Gender: </label>
+            <input type = "radio" name="gender"> Male
+            <input type = "radio" name="gender"> Female
+            <input type = "radio" name="gender"> Other
+            <br><br>
+
+            <label>Marital Status: </label>
+            <select>
+                <option>--Select--</option>
+                <option>Married</option>
+                <option>UnMarried</option>
+            </select>
+        </fieldset>
+    </br>
+
+        <fieldset>
+            <legend><h2>Education Details</h2></legend>
+            <label>Highest Qualification: </label> 
+            <select>
+                <option>--select Qualification--</option>
+                <option>SSLC</option>
+                <option>HSC</option>
+                <option>Diploma</option>
+                <option>UG</option>
+                <option>PG</option>
+            </select>
+            <br><br>
+
+            <label>College Name: </label> <input type="text">
+            <br><br>
+
+            <label>Year of Passing: </label> <input type="number"min="1900" max="2026">
+            <br><br>
+            
+            <label>Percentage: </label> <input type="text" size="4">
+            <br><br>
+        </fieldset>
+    </br>
+
+        <fieldset>
+            <legend><h2>Professional Details</h2></legend>
+            <label>Experience (Years): </label>
+            <input type="text" size="4"><br><br>
+            <label>Skills: </label> 
+            <input type = "checkbox"> HTML 
+            <input type = "checkbox"> CSS
+            <input type = "checkbox"> JavaScript
+            <input type = "checkbox"> Python 
+            <input type = "checkbox"> React
+            <br><br>
+            <label>Current Company: </label>
+             <input type = "text">
+             <br><br>
+            <label>Expected Salary: </label>
+             <input type = "text">
+        </fieldset>
+    <br>
+        <fieldset>
+            <legend><h2>Account Setup</h2></legend>
+            <label>Username: </label>
+            <input type="text"><br><br>
+            <label>Password: </label>
+            <input type="password"><br><br>
+            <label>Confirm Password: </label>
+            <input type="password"><br><br>
+            <label>Security Question: </label>
+            <select>
+                <option>Your Pet Name?</option>
+                <option>Your Nickname?</option>
+            </select>
+            <br><br>
+            <label>Answer: </label>
+             <input type = "text">
+        </fieldset>
+    <br>
+
+        <fieldset>
+            <legend><h2>Address Details</h2></legend>
+            <label>Address Line: </label>
+            <textarea rows="4" cols="40"></textarea>
+            <br><br>
+            <label>City: </label>
+            <input type="text"><br><br>
+            <label>State: </label>
+            <input type="text"><br><br>
+            <label>Pincode: </label>
+            <input type="text"><br><br>
+            <label>Country: </label>
+            <input type="text"><br><br>
+
+        </fieldset>
+    <br>
+
+        <fieldset>
+            <legend><h2>Emergency Contact</h2></legend>
+            <label>Contact Person Name: </label>
+            <input type="text"><br><br>
+            <label>Relationship: </label>
+            <input type="text"><br><br>
+            <label>Emergency Phone: </label>
+            <input type="text"><br><br>
+
+        </fieldset>
+    <br>
+
+        <fieldset>
+            <legend><h2>Upload Documents</h2></legend>
+            <label>Upload Resume: </label>
+            <input type="file"><br><br>
+            <label>Upload Profile Photo: </label>
+            <input type="file"><br><br>
+        </fieldset>
+    <br>
+
+        <fieldset>
+            <legend><h2>Declaration</h2></legend>
+            <input type="checkbox">I hereby declare that the above information is true and correct.
+            <br><br>
+        </fieldset>
+    <br>
+
+        <input type="submit" value="Submit Registration">
+        <input type="reset" value="Reset Form">
+
+    </form>
+    <hr>
+     &copy; 2026 Universal Registration System
+     <br><br>
+
+</body>
+</html>
